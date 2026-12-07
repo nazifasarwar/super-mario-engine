@@ -1,0 +1,121 @@
+PASS AllocFrameBuffer gets 64000 bytes
+PASS ResetMap restores all 720 tiles
+PASS ResetEnemies slot 0 = Goomba
+PASS ResetEnemies slot 0 x
+PASS Goomba starts walking left 0.5
+PASS Koopa speed 0.75
+PASS Unused slot 7 empty
+PASS Enemies wait until near the screen
+PASS Goomba at screen x 320 activates
+PASS Koopa at screen x 416 still waits
+PASS Waiting enemy does not move
+PASS Goomba moves 0.5 px (whole part)
+PASS Goomba stays on the ground
+PASS Goomba turned round at the pipe
+PASS Goomba walks off into the pit and is removed
+PASS Koopa does not fall into the pit
+PASS Koopa turns exactly at the pit edge
+PASS Goomba A turned at Goomba B
+PASS Goomba B turned at Goomba A
+PASS Enemy at screen x -40 kept
+PASS Enemy at screen x -50 removed
+PASS Stomped Goomba is flat
+PASS Stomp +100
+PASS Mario bounces -3
+PASS Stomp does not hurt Mario
+PASS Flat Goomba removed after ~1 s
+PASS Stomp with Space held bounces higher
+PASS Both Goombas stomped in the same frame
+PASS Chain 100 + 200
+PASS Second Goomba is not a side hit
+PASS Landing resets the stomp chain
+PASS Small Mario walking into a Goomba dies
+PASS Super Mario touched -> Small
+PASS Super Mario touched -> not dead
+PASS Blinking after the hit
+PASS No damage while blinking
+PASS Stomp still works while blinking
+PASS Stomped Koopa becomes a shell
+PASS Koopa stomp +100
+PASS Touching a still shell kicks it
+PASS Shell slides away from Mario (right)
+PASS Kick +400
+PASS The kick does not hurt Mario
+PASS Sliding shell removes the Goomba
+PASS Shell kill +500
+PASS Mario safe behind the shell
+PASS Sliding shell bounces off a wall
+PASS Sliding shell kills Small Mario
+PASS Stomping a sliding shell stops it
+PASS Stopped shell speed 0
+PASS Small Mario bumps a brick
+PASS Brick stays for Small Mario
+PASS Bump gives no points
+PASS Super Mario breaks a brick
+PASS Broken brick becomes sky
+PASS Brick +50
+PASS ? block releases a coin
+PASS ? coin: coins +1
+PASS ? coin: +200
+PASS Coin pops out
+PASS Empty block: nothing
+PASS Each block gives its coin once
+PASS Original map unchanged
+PASS Ground: nothing
+PASS Jumping into ? block empties it
+PASS Jump into ? block: coin
+PASS ? block releases the mushroom
+PASS Mushroom appears on top of the block
+PASS Mushroom moves right 1 px/frame
+PASS Mushroom falls off the block onto the ground
+PASS Mushroom turns at the pipe
+PASS Mushroom makes Mario Super
+PASS Grows upward (feet fixed)
+PASS Mushroom +1000
+PASS Mushroom removed after collecting
+PASS Mushroom falling in a pit disappears
+PASS Mushroom off the left of the screen disappears
+PASS Sprite at x=-15 shows its last column at x=0
+PASS Clipped drawing never writes past the buffer
+PASS keep regs ResetMap
+PASS keep regs EntityWallAt
+PASS keep regs EntityFloorAt
+PASS keep regs MoveEntity
+PASS keep regs ResetEnemies
+PASS keep regs EnemyTurnOthers
+PASS keep regs ShellKills
+PASS keep regs UpdateOneEnemy
+PASS keep regs UpdateEnemies
+PASS keep regs EnemyVsMario
+PASS keep regs MarioVsEnemies
+PASS keep regs HitBlock
+PASS keep regs ProcessHeadHit
+PASS keep regs SpawnMushroom
+PASS keep regs UpdateMushroom
+PASS keep regs MushroomVsMario
+PASS keep regs UpdateCoinPop
+PASS keep regs ResetItems
+PASS keep regs ClearBuffer
+PASS keep regs PixelOffset
+PASS keep regs PutPixel
+PASS keep regs FillRect
+PASS keep regs DrawFrame
+PASS keep regs DrawSprite
+PASS keep regs DrawTile
+PASS keep regs DrawMap
+PASS keep regs DrawClouds
+PASS keep regs DrawFlag
+PASS keep regs DrawMario
+PASS keep regs DrawEnemies
+PASS keep regs DrawItems
+PASS keep regs DrawWorld
+PASS keep regs DrawChar
+PASS keep regs DrawText
+PASS keep regs StrLen
+PASS keep regs DrawTextCentered
+PASS keep regs DrawNumber
+PASS keep regs DrawHUD
+PASS keep regs CopyBufferToVGA
+PASS FreeFrameBuffer
+
+TOTAL PASS=0077 FAIL=0000

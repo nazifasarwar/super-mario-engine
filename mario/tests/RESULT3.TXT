@@ -1,0 +1,115 @@
+PASS AllocFrameBuffer
+PASS Program starts on the title
+PASS START highlighted
+PASS Down -> EXIT highlighted
+PASS Up -> START highlighted
+PASS Holding Down moves only once
+PASS Enter on EXIT -> EXIT
+PASS Esc on title -> EXIT
+PASS Enter on START -> PLAYING
+PASS New game: score 0
+PASS New game: 3 lives
+PASS New game: coins 0
+PASS New game: time 300
+PASS New game: Small Mario
+PASS New game: start x 32
+PASS New game: camera 0
+PASS Right arrow moves Mario
+PASS P -> PAUSED
+PASS Paused: Mario frozen
+PASS Paused: clock frozen
+PASS Paused: enemies frozen
+PASS P again -> PLAYING
+PASS Esc in PAUSED -> TITLE
+PASS Esc in PLAYING -> TITLE
+PASS 30 updates = 1 second off the clock
+PASS Touching a Goomba -> DYING
+PASS Death shows the jump pose
+PASS Death animation 1.5-3 s
+PASS DYING -> LIFE LOST
+PASS Clock frozen while dying
+PASS Lives - 1
+PASS Life-lost screen about 2 s
+PASS LIFE LOST -> PLAYING
+PASS Clock back to 300
+PASS Mario back at the start
+PASS Camera back to 0
+PASS Small Mario after a death
+PASS Score kept after a death
+PASS Coins kept after a death
+PASS Map restored after a death
+PASS Enemies back at their start
+PASS Super Mario falls in a pit -> dies
+PASS Pit death: lives - 1
+PASS Debug key T: time = 5
+PASS Clock 0 -> Mario dies
+PASS Last life lost -> GAME OVER
+PASS Lives 0 at game over
+PASS Game over waits for Enter
+PASS Enter on GAME OVER -> TITLE
+PASS New game after game over: 3 lives
+PASS New game after game over: score 0
+PASS Debug key C: coins = 99
+PASS 100th coin -> coins 0
+PASS 100th coin -> +1 life
+PASS Touching the pole -> WIN
+PASS Flag top -> 5000
+PASS Flag points added
+PASS WIN -> LEVEL COMPLETE
+PASS Win sequence 1-5 s
+PASS Clock frozen after the flag
+PASS Time bonus 187 x 50 = 9350
+PASS Final score = 6000 + 9350
+PASS Completing the level gives no life
+PASS Flag slid down
+PASS Complete screen waits for Enter
+PASS Enter -> TITLE
+PASS Low touch -> WIN
+PASS Flag bottom -> 100
+PASS Super Mario feet row 4 -> 2000
+PASS Super Mario win completes too
+PASS Speaker on
+PASS Speaker off after 3 updates
+PASS INT 09h points to KeyboardISR
+PASS INT 08h points to TimerISR
+PASS Timer: ~30 ticks per BIOS second
+PASS Timer: ticks in 18 BIOS ticks (exact 30)
+PASS WaitTick returns 1 tick
+PASS INT 09h offset restored
+PASS INT 09h segment restored
+PASS INT 08h offset restored
+PASS INT 08h segment restored
+PASS Remove twice is harmless
+PASS keep regs KeyHeld
+PASS keep regs KeyHit
+PASS keep regs UpdateKeyEdges
+PASS keep regs ReadInputs
+PASS keep regs StartSound
+PASS keep regs UpdateSound
+PASS keep regs SpeakerOff
+PASS keep regs SetTimerRate
+PASS keep regs ResetLevel
+PASS keep regs NewGame
+PASS keep regs DrawChar2x
+PASS keep regs DrawTextBig
+PASS keep regs DrawTile
+PASS keep regs DrawTile clipped
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState (all states)
+PASS keep regs DrawState (all states)
+PASS keep regs UpdateState EXIT
+
+TOTAL PASS=0071 FAIL=0000

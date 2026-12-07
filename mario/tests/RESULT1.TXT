@@ -1,0 +1,183 @@
+PASS AddVelocity +1.5 whole
+PASS AddVelocity +1.5 fraction
+PASS AddVelocity carry from fraction
+PASS AddVelocity -0.25 whole
+PASS AddVelocity -5.5 from 0 (-5.5 -> -6 +.5)
+PASS ApproachZero +30h
+PASS ApproachZero no overshoot (+)
+PASS ApproachZero no overshoot (-)
+PASS ApproachZero -30h
+PASS ClampSigned below min
+PASS ClampSigned above max
+PASS ApplyGravity limit
+PASS ApplyGravity on rising speed
+PASS GetTile ground
+PASS GetTile x<0 = wall
+PASS GetTile x=960 = wall
+PASS GetTile y<0 = sky
+PASS GetTile row 12 = sky
+PASS GetTile pit
+PASS GetTile ? mushroom (6,6)
+PASS GetTile flag top (56,2)
+PASS GetTile last tile (59,11)
+PASS IsSolid coin
+PASS IsSolid stair
+PASS IsSolid bad code = solid
+PASS SetTile last tile
+PASS SetTile leaves original map unchanged
+PASS SetTile out of range writes nothing
+PASS AddScore carry to high word
+PASS AddScore low word after carry
+PASS AddScore clamp hi
+PASS AddScore clamp lo (999999)
+PASS AddScore at max stays 999999
+PASS NumToDigits 999999 first 2
+PASS NumToDigits 999999 last 2
+PASS NumToDigits 065600 a
+PASS NumToDigits 065600 b
+PASS NumToDigits 065600 c
+PASS NumToDigits 0 -> 000
+PASS NumToDigits count 0 writes nothing
+PASS Stomp chain 100+200+400
+PASS Stomp 10 = 8000
+PASS Stomp 11 = 1-UP (0 points)
+PASS Stomp 11 gives a life
+PASS Stomp chain capped
+PASS 100 coins -> coins 0
+PASS 100 coins -> +1 life
+PASS 100 coins -> +20000
+PASS Lives never above 99
+PASS Flag row 1
+PASS Flag row 3
+PASS Flag row 4
+PASS Flag row 5
+PASS Flag row 7
+PASS Flag row 8
+PASS Time bonus 187 x 50
+PASS Time bonus 300 x 50
+PASS Clock: 30 frames = 1 second
+PASS Clock: alive at 1
+PASS Clock reaches 0
+PASS Clock 0 kills Mario
+PASS Clock never below 0
+PASS RectOverlap touching edges = no
+PASS RectOverlap corner 1px = yes
+PASS RectOverlap contained, negative coords
+PASS IsStomp falling from above
+PASS IsStomp feet exactly at middle
+PASS IsStomp feet below middle = hurt
+PASS IsStomp vy=0 = hurt
+PASS IsStomp rising = hurt
+PASS Camera x=100 -> 0
+PASS Camera x=160 -> 0
+PASS Camera x=200 -> 40
+PASS Camera x=500 -> 340
+PASS Camera walking back stays 340
+PASS Left wall pushes Mario to camera
+PASS Left wall speed = 0
+PASS Camera x=800 -> 640
+PASS Camera end stays 640
+PASS IsVisibleX screen -15
+PASS IsVisibleX screen -16
+PASS IsVisibleX screen 319
+PASS IsVisibleX screen 320
+PASS Walk: 1 frame accel
+PASS Walk: max 1.5
+PASS Run: max 2.5
+PASS Shift released: slows gently
+PASS Brake: opposite key
+PASS Facing follows last key
+PASS Friction stops in 24 frames
+PASS Pose stand
+PASS Pose jump
+PASS Full jump apex y=80 (63 px, ~3.9 tiles)
+PASS Lands back on ground
+PASS on_ground after landing
+PASS Held Space does not re-jump
+PASS Tap jump apex y=129 (small hop)
+PASS No double jump in the air
+PASS Stops at pipe wall x=242
+PASS Speed 0 at the wall
+PASS Still on the ground at the wall
+PASS Stops at pipe wall from the right
+PASS Left wall speed 0
+PASS Level left end x=0
+PASS Level right end x=944
+PASS Right end speed 0
+PASS Flag base block stops Mario
+PASS Walking on ground never touches the pole
+PASS Fall at max speed: no sink
+PASS Super Mario lands y=128
+PASS Stands on pipe top
+PASS Pit kills Mario
+PASS Pit kills Super Mario too
+PASS Head hits ? block
+PASS Head hit col 6
+PASS Head hit row 6
+PASS Head stops under the block
+PASS Head hit vy = 0
+PASS Head over 2 tiles uses centre
+PASS Running jump clears the 3-high pipe
+PASS Climbs 4 stairs and reaches the flag
+PASS TouchingFlag
+PASS Feet row at y=100
+PASS Not touching flag 1 tile away
+PASS Map coin collected
+PASS Map coin +200
+PASS Coin tile becomes sky
+PASS Original map still has the coin
+PASS Next coin, no double count
+PASS Grow keeps feet (y 144 -> 128)
+PASS Super HP 2
+PASS Hurt Super -> shrinks
+PASS Shrink keeps feet
+PASS Small HP 1
+PASS 2 s invulnerability
+PASS Hurt while blinking = nothing
+PASS Blink: visible every other frame
+PASS Hurt Small -> dies
+PASS Death cause enemy
+PASS Mushroom while Super: HP stays 2
+PASS Mushroom +1000
+PASS Mushroom while Super: no move
+PASS keep regs AddVelocity
+PASS keep regs ApproachZero
+PASS keep regs ClampSigned
+PASS keep regs ApplyGravity
+PASS keep regs GetTile
+PASS keep regs SetTile
+PASS keep regs IsSolid
+PASS keep regs IsSolidAt
+PASS keep regs AddScore
+PASS keep regs AddLife
+PASS keep regs CollectCoin
+PASS keep regs AwardStomp
+PASS keep regs FlagPoints
+PASS keep regs TimeBonusPoints
+PASS keep regs CountClock
+PASS keep regs NumToDigits
+PASS keep regs RectOverlap
+PASS keep regs IsStomp
+PASS keep regs CollectMapCoins
+PASS keep regs TouchingFlag
+PASS keep regs MarioFeetRow
+PASS keep regs UpdateCamera
+PASS keep regs WorldToScreenX
+PASS keep regs IsVisibleX
+PASS keep regs UpdateMarioSpeed
+PASS keep regs MarioJump
+PASS keep regs ProbeColumn
+PASS keep regs ProbeRow
+PASS keep regs MoveMarioX
+PASS keep regs MoveMarioY
+PASS keep regs UpdatePose
+PASS keep regs UpdateMario
+PASS keep regs MarioBounce
+PASS keep regs ChangeForm
+PASS keep regs HurtMario
+PASS keep regs GrowMario
+PASS keep regs UpdateInvuln
+PASS keep regs MarioVisible
+PASS keep regs ResetMario
+
+TOTAL PASS=00B5 FAIL=0000
